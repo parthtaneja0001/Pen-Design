@@ -2,6 +2,6 @@ package exception;
 
 public class PenNotStartedException extends RuntimeException {
     public PenNotStartedException() {
-        super("Pen must be started before writing. Call start() first.");
+        super("Cannot write, pen is not started");
     }
 }

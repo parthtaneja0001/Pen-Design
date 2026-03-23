@@ -62,10 +62,10 @@ src/
 
 ```java
 Pen pen = PenFactory.createPen(PenType.BALLPOINT, "Blue", StartCloseType.CLICK);
-pen.start();          // Clicking pen to extend tip.
-pen.write("Hello");   // [Ballpoint] Writing with rolling ball mechanism: Hello
-pen.refill("Red");    // Replacing cartridge with Red ink refill.
-pen.close();          // Clicking pen to retract tip.
+pen.start();          // Pen clicked open
+pen.write("Hello");   // Ballpoint pen writing: Hello
+pen.refill("Red");    // Refilled with Red cartridge
+pen.close();          // Pen clicked shut
 ```
 
 ## Adding a New Pen Type

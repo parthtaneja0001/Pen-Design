@@ -7,8 +7,6 @@ import model.Pen;
 public class Main {
     public static void main(String[] args) {
 
-        // --- Ballpoint pen with click mechanism ---
-        System.out.println("=== Ballpoint Pen (Click) ===");
         Pen ballpoint = PenFactory.createPen(PenType.BALLPOINT, "Blue", StartCloseType.CLICK);
         ballpoint.start();
         ballpoint.write("Hello World");
@@ -16,28 +14,29 @@ public class Main {
         ballpoint.write("Now in red");
         ballpoint.close();
 
-        // --- Gel pen with cap ---
-        System.out.println("\n=== Gel Pen (Cap) ===");
+        System.out.println();
+
         Pen gel = PenFactory.createPen(PenType.GEL, "Black", StartCloseType.CAP);
         gel.start();
-        gel.write("Smooth writing");
+        gel.write("Testing gel pen");
         gel.close();
 
-        // --- Ink pen with cap ---
-        System.out.println("\n=== Ink Pen (Cap) ===");
+        System.out.println();
+
         Pen ink = PenFactory.createPen(PenType.INK, "Black", StartCloseType.CAP);
         ink.start();
-        ink.write("Fountain pen writing");
+        ink.write("Fountain pen test");
         ink.refill("Green");
         ink.close();
 
-        // --- Exception: writing without starting ---
-        System.out.println("\n=== Exception Demo ===");
+        System.out.println();
+
+        // writing without starting should throw
         Pen unstarted = PenFactory.createPen(PenType.GEL, "Red", StartCloseType.CLICK);
         try {
-            unstarted.write("This should fail");
+            unstarted.write("test");
         } catch (PenNotStartedException e) {
-            System.out.println("Caught: " + e.getMessage());
+            System.out.println(e.getMessage());
         }
     }
 }

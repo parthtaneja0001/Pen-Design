@@ -3,11 +3,11 @@ package strategy.startclose;
 public class ClickStrategy implements StartCloseStrategy {
     @Override
     public void start() {
-        System.out.println("Clicking pen to extend tip.");
+        System.out.println("Pen clicked open");
     }
 
     @Override
     public void close() {
-        System.out.println("Clicking pen to retract tip.");
+        System.out.println("Pen clicked shut");
     }
 }
